@@ -1,6 +1,4 @@
-Claro! Fiz tudo em **português**, mantendo a estética roxa/tech do seu GitHub, mas deixando o texto mais com a sua cara e alinhado com sua trajetória. É só copiar e colar no `README.md`:
 
-````markdown
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=300&color=0:050505,50:6d28d9,100:a855f7&text=SOPHIA%20HONORATO&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
