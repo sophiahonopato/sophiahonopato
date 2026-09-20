@@ -1,125 +1,258 @@
+Claro! Fiz tudo em **português**, mantendo a estética roxa/tech do seu GitHub, mas deixando o texto mais com a sua cara e alinhado com sua trajetória. É só copiar e colar no `README.md`:
+
+````markdown
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=300&color=0:050505,50:6d28d9,100:a855f7&text=SOPHIA%20HONORATO&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=2500&pause=800&color=C084FC&center=true&vCenter=true&width=900&lines=SYSTEM+BOOTING...;FULL+STACK+DEVELOPER;REACT+%7C+JAVA+%7C+PYTHON;AI+%7C+SOFTWARE+ENGINEERING;WELCOME+TO+MY+CODE+UNIVERSE"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=2500&pause=800&color=C084FC&center=true&vCenter=true&width=900&lines=INICIANDO+SISTEMA...;ESTUDANTE+DE+DESENVOLVIMENTO;DESENVOLVEDORA+FRONT-END;REACT+%7C+JAVASCRIPT+%7C+UI%2FUX;TRANSFORMANDO+IDEIAS+EM+PROJETOS"/>
 
 </div>
 
 ---
 
-## 🤖 SOPHIA AI CORE
+## 🤖 SOPHIA SYSTEM
 
 ```bash
-╭────────────────────────────╮
-│     SOPHIA SYSTEM v2.0     │
-╰────────────────────────────╯
+╭────────────────────────────────╮
+│       SOPHIA SYSTEM v3.0       │
+╰────────────────────────────────╯
 
-Initializing system...
+Inicializando sistema...
 
 ████████████████████ 100%
 
-✔ Developer detected
-✔ Creativity enabled
-✔ Code engine activated
-✔ Projects loaded
+✔ Desenvolvedora detectada
+✔ Criatividade ativada
+✔ Projetos carregados
+✔ Curiosidade ativada
+✔ Aprendizado contínuo
 
 STATUS: ONLINE 🚀
 ```
 
 ---
 
-## 👩‍💻 About Me
+## 👩‍💻 Sobre mim
 
 ```javascript
 const Sophia = {
 
- name: "Sophia Honorato",
+  nome: "Sophia Honorato",
 
- role: "Full Stack Developer",
+  função: "Estudante de Desenvolvimento de Software",
 
- location: "São Paulo, Brazil 🇧🇷",
+  localização: "São Paulo, Brasil 🇧🇷",
 
- stack: {
-    frontend: [
-      "React",
-      "JavaScript",
-      "TypeScript",
-      "HTML",
-      "CSS"
-    ],
+  formação: {
+    atual: "IoT — Senac",
+    objetivo: "Engenharia de Software"
+  },
 
-    backend: [
-      "Java",
-      "Node.js",
-      "Python"
-    ],
+  foco: [
+    "Desenvolvimento Front-end",
+    "React",
+    "JavaScript",
+    "UI/UX",
+    "Engenharia de Software",
+    "Inteligência Artificial"
+  ],
 
-    database: [
-      "MySQL",
-      "Supabase"
-    ]
- },
+  ferramentas: [
+    "Git",
+    "GitHub",
+    "Figma",
+    "Canva",
+    "VS Code",
+    "Vercel"
+  ],
 
- tools: [
-   "Git",
-   "GitHub",
-   "Figma",
-   "VS Code"
- ],
-
- passion:
- "Building digital experiences 🚀"
+  paixões: [
+    "Tecnologia",
+    "Criação de projetos",
+    "Design",
+    "Fitness",
+    "Aprendizado"
+  ]
 
 }
 ```
 
 ---
 
-## ⚡ Tech Stack
+## 💜 Minha trajetória
+
+Desde pequena, sempre tive curiosidade por tecnologia e por entender como as coisas funcionam.
+
+Hoje, transformo essa curiosidade em projetos, explorando desenvolvimento de software, design, interfaces e novas tecnologias.
+
+Sou estudante de **IoT no Senac** e venho construindo minha experiência através de projetos acadêmicos, pessoais, trabalhos em grupo e projetos para clientes.
+
+Meu objetivo é continuar evoluindo como desenvolvedora e construir uma base cada vez mais sólida em **Engenharia de Software, Front-end, React, JavaScript, UI/UX e Inteligência Artificial**.
+
+Além da tecnologia, também tenho uma grande paixão por **fitness, disciplina e desenvolvimento pessoal**. São áreas que fazem parte da minha rotina e da forma como encaro meus estudos e projetos.
+
+> "Transformando curiosidade em projetos."
+
+---
+
+## ⚡ Tecnologias
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,java,python,mysql,supabase,git,github,figma,vscode,docker&perline=8"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,python,java,mysql,git,github,figma,vscode,vercel&perline=7"/>
 
 </div>
 
 ---
 
-## 🚀 Featured Projects
+## 🎨 Design + Desenvolvimento
 
-| 🚀 Project | 💡 Description |
-|---|---|
-| 💄 Divine | Beauty E-commerce |
-| ⚡ Core Sync | Business Dashboard |
-| 🌿 Nutre Care | Eco Makeup Brand |
-| 🌸 Mosaico Rosa | AI + Lovable Project |
-| 🌊 Mar & Brisa | Modern Landing Page |
-| 🎵 Projeto Music | Music Experience |
-| 🌍 Milton Santos | Educational Website |
+Gosto de participar de todo o processo de criação de um projeto, desde a ideia até o desenvolvimento:
+
+```text
+💡 IDEIA
+   ↓
+🔎 PESQUISA
+   ↓
+📐 WIREFRAME
+   ↓
+🎨 UI / UX
+   ↓
+💻 DESENVOLVIMENTO
+   ↓
+🧪 TESTES
+   ↓
+🚀 DEPLOY
+   ↓
+🌐 PROJETO NO AR
+```
+
+### 🛠️ Ferramentas que utilizo
+
+- 🎨 Figma
+- 🖌️ Canva
+- 💻 React
+- ⚡ JavaScript
+- 🧩 HTML & CSS
+- 🔧 Git & GitHub
+- ☁️ Vercel
+- 🐍 Python
+- 🤖 Inteligência Artificial
 
 ---
 
-## 🧠 Current Mission
+## 🚀 Projetos
+
+Alguns dos projetos que fazem parte da minha trajetória:
+
+| 🚀 Projeto | 💡 Sobre |
+|---|---|
+| 💜 **Wishes Brand** | E-commerce desenvolvido com React, com catálogo, carrinho e fluxo de compra |
+| ⚡ **Core Sync** | Interface web desenvolvida para uma experiência digital empresarial |
+| 🌊 **Mar & Brisa** | Landing page moderna com foco em design e experiência visual |
+| 🌱 **NutreCare** | Projeto desenvolvido durante minha formação no ESPRO |
+| 💄 **Divine Glow** | E-commerce fictício de maquiagem |
+| 🌐 **Plural** | Projeto em grupo desenvolvido no Senac com foco em tecnologia e comunidade |
+| 🧺 **Site para Lavanderia** | Projeto desenvolvido para um cliente |
+| 🎵 **Projeto Music** | Experiência web desenvolvida com foco em interface e interação |
+
+---
+
+## 🧠 O que estou aprendendo
 
 ```bash
-> Loading objectives...
+> carregando trilha de aprendizado...
 
-[██████████] React Development
+[██████████] React & Front-end
 
-[████████░░] Backend Skills
+[█████████░] JavaScript
 
-[███████░░░] Artificial Intelligence
+[████████░░] Engenharia de Software
 
-[██████████] Creating Projects
+[████████░░] Desenvolvimento Backend
+
+[███████░░░] Inteligência Artificial
+
+[███████░░░] Python
+
+[██████░░░░] UI/UX
 
 STATUS:
-Never stop learning 🚀
+Aprender → Criar → Melhorar
 ```
 
 ---
 
-## 🌎 Connect With Me
+## 🌎 Além do código
+
+A tecnologia é uma das minhas maiores paixões, mas não é a única.
+
+Também gosto de:
+
+```text
+💻 Tecnologia
+🎨 Design
+🏋️ Fitness
+📚 Estudos
+🚀 Desenvolvimento pessoal
+🤖 Inteligência Artificial
+🌱 Aprendizado constante
+🤝 Comunidade e Networking
+```
+
+Acredito que evoluir como desenvolvedora também significa evoluir como pessoa.
+
+---
+
+## ☕ Comunidade
+
+Também gosto de participar de iniciativas relacionadas à tecnologia, ajudando na criação de conteúdos, projetos, eventos e experiências para aproximar mais pessoas da área.
+
+Acredito que a tecnologia fica ainda mais interessante quando existe **comunidade, troca de conhecimento e colaboração**.
+
+---
+
+## 🎯 Próximos passos
+
+```bash
+╭─────────────────────────────────╮
+│        MEUS OBJETIVOS            │
+╰─────────────────────────────────╯
+
+[██████████] Criar projetos reais
+
+[█████████░] Evoluir no Front-end
+
+[████████░░] Aprofundar Backend
+
+[████████░░] Estudar Engenharia de Software
+
+[███████░░░] Explorar Inteligência Artificial
+
+[████████░░] Construir meu portfólio
+
+[████████░░] Continuar aprendendo
+
+PRÓXIMO NÍVEL:
+ENGENHARIA DE SOFTWARE 🚀
+```
+
+---
+
+## 📊 GitHub
+
+<div align="center">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=sophiahonopato&show_icons=true&theme=midnight-purple&include_all_commits=true&count_private=true"/>
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sophiahonopato&layout=compact&langs_count=8&theme=midnight-purple"/>
+
+</div>
+
+---
+
+## 🌎 Vamos nos conectar?
 
 <div align="center">
 
@@ -137,10 +270,12 @@ Never stop learning 🚀
 
 <div align="center">
 
-### 💜 "Turning ideas into code and code into experiences."
+### 💜 "Transformando curiosidade em projetos."
 
 <img src="https://komarev.com/ghpvc/?username=sophiahonopato&style=for-the-badge&color=8A2BE2"/>
 
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=150&section=footer&color=0:050505,50:6d28d9,100:a855f7"/>
+
+````
