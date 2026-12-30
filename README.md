@@ -19,9 +19,11 @@ Sou dev full stack, founder da **Made by Louder** e maratonista. Juntei dev, des
 
 ## Projeto em destaque
 
-<img src="./assets/meteolouco.svg" width="100%" alt="meteolouco.exe: por onde começar na tecnologia sem gastar nada.">
+<a href="https://meteolouco.vercel.app"><img src="./assets/meteolouco.svg" width="100%" alt="meteolouco.exe: por onde começar na tecnologia sem gastar nada."></a>
 
 Uma página pra quem tá no zero, com cursos gratuitos, comunidades, programas e vagas. Tem um plano de 4 semanas em que cada semana pronta acende uma ponta da estrela. Feita em HTML, CSS e JavaScript, sem nenhuma biblioteca.
+
+**[Abrir meteolouco.vercel.app](https://meteolouco.vercel.app)**
 
 ## Mais projetos
 
