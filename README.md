@@ -1,6 +1,14 @@
-<img src="https://raw.githubusercontent.com/sophiahonopato/sophiahonopato/main/assets/banner.png" width="100%" alt="Sophia Honorato. Dev full stack e founder da Made by Louder.">
+<div align="center">
 
-<img src="https://raw.githubusercontent.com/sophiahonopato/sophiahonopato/main/assets/faixa.png" width="100%" alt="Construa em público. Erre barato.">
+# ✦ Sophia Honorato ✦
+
+**Dev full stack · Founder da Made by Louder**
+
+[Instagram](https://www.instagram.com/sosohonorato.exe/) &nbsp;✦&nbsp; [TikTok](https://www.tiktok.com/@sosohonorato.exe) &nbsp;✦&nbsp; [LinkedIn](https://www.linkedin.com/in/sophiahonorato) &nbsp;✦&nbsp; [Portfólio](https://portfoliohonorato.vercel.app)
+
+</div>
+
+---
 
 ### Comecei no balcão de uma loja. Hoje eu tenho a minha empresa.
 
@@ -11,21 +19,27 @@ Sou dev full stack, founder da **Made by Louder** e maratonista. Juntei dev, des
 - Estudo **IoT no Senac** e quero seguir pra Engenharia de Software
 - Moro na periferia, e tudo o que fiz na área foi 100% gratuito
 
-<a href="https://www.instagram.com/sosohonorato.exe/"><img src="https://raw.githubusercontent.com/sophiahonopato/sophiahonopato/main/assets/instagram.png" height="46" alt="Instagram"></a>
-<a href="https://www.tiktok.com/@sosohonorato.exe"><img src="https://raw.githubusercontent.com/sophiahonopato/sophiahonopato/main/assets/tiktok.png" height="46" alt="TikTok"></a>
-<a href="https://www.linkedin.com/in/sophiahonorato"><img src="https://raw.githubusercontent.com/sophiahonopato/sophiahonopato/main/assets/linkedin.png" height="46" alt="LinkedIn"></a>
+> **Construa em público. Erre barato.**
 
-<img src="https://raw.githubusercontent.com/sophiahonopato/sophiahonopato/main/assets/stack.png" width="100%" alt="Tecnologias que eu uso: HTML, CSS, JavaScript, TypeScript, React, Node.js, Python, Java, MySQL, Git, Figma e Vercel.">
+## ✦ O que eu uso
 
-## Projeto em destaque
+| | |
+|---|---|
+| **Front-end** | `HTML` `CSS` `JavaScript` `TypeScript` `React` |
+| **Back-end e dados** | `Node.js` `Python` `Java` `MySQL` |
+| **Ferramentas** | `Git` `Figma` `Vercel` |
 
-<a href="https://meteolouco.vercel.app"><img src="https://raw.githubusercontent.com/sophiahonopato/sophiahonopato/main/assets/meteolouco.png" width="100%" alt="meteolouco.exe: por onde começar na tecnologia sem gastar nada."></a>
+## ✦ Projeto em destaque
+
+### [meteolouco.exe](https://meteolouco.vercel.app)
+
+**Por onde começar na tecnologia sem gastar nada.**
 
 Uma página pra quem tá no zero, com cursos gratuitos, comunidades, programas e vagas. Tem um plano de 4 semanas em que cada semana pronta acende uma ponta da estrela. Feita em HTML, CSS e JavaScript, sem nenhuma biblioteca.
 
-**[Abrir meteolouco.vercel.app](https://meteolouco.vercel.app)**
+**[Abrir meteolouco.vercel.app →](https://meteolouco.vercel.app)**
 
-## Mais projetos
+## ✦ Mais projetos
 
 | Projeto | O que é | Links |
 |---|---|---|
@@ -39,14 +53,18 @@ Uma página pra quem tá no zero, com cursos gratuitos, comunidades, programas e
 | **Projeto Music** | Experiência web com foco em interface e interação | [Código](https://github.com/sophiahonopato/Projeto-Music) |
 | **Wishes Brand** | E-commerce em React, com catálogo, carrinho e fluxo de compra |  |
 
-## Quer tirar uma ideia do papel?
+## ✦ Quer tirar uma ideia do papel?
 
-<a href="https://www.instagram.com/madebylouder/"><img src="https://raw.githubusercontent.com/sophiahonopato/sophiahonopato/main/assets/louder.png" width="100%" alt="Made by Louder. Sua marca tá falando alto o suficiente? Sites e sistemas, identidade visual, conteúdo e audiovisual, cobertura de eventos."></a>
+> ### Sua marca tá falando alto o suficiente?
 
-A Louder faz do site de uma página ao sistema sob medida. Chama na DM e conta o que você precisa.
+A **Made by Louder** faz do site de uma página ao sistema sob medida, e também identidade visual, conteúdo e audiovisual e cobertura de eventos.
 
-<a href="https://www.instagram.com/madebylouder/"><img src="https://raw.githubusercontent.com/sophiahonopato/sophiahonopato/main/assets/louder-insta.png" height="46" alt="@madebylouder no Instagram"></a>
+**[Chama na DM: @madebylouder →](https://www.instagram.com/madebylouder/)**
 
 ---
 
+<div align="center">
+
 **Feito e no ar vale mais que perfeito na gaveta.**
+
+</div>
