@@ -1,20 +1,6 @@
 <div align="center">
-<pre>
-                                                          ▒           
-                                                         ▓▒▒          
-███████  ██████  ██████  ██   ██ ██  █████             ▓▓▓▒▒▒▒        
-██      ██    ██ ██   ██ ██   ██ ██ ██   ██          ░░░▓▓▒▒▒███      
-███████ ██    ██ ██████  ███████ ██ ███████    ░░░░░░░░░░░▓▓▓▓▓▓▓▓▓▓▓▓
-     ██ ██    ██ ██      ██   ██ ██ ██   ██          ▒▒▒███░░▓▓▓      
-███████  ██████  ██      ██   ██ ██ ██   ██            ████░░░        
-                                                         ██░          
-                                                          █           
-██   ██  ██████  ███    ██  ██████  ██████   █████  ████████  ██████  
-██   ██ ██    ██ ████   ██ ██    ██ ██   ██ ██   ██    ██    ██    ██ 
-███████ ██    ██ ██ ██  ██ ██    ██ ██████  ███████    ██    ██    ██ 
-██   ██ ██    ██ ██  ██ ██ ██    ██ ██   ██ ██   ██    ██    ██    ██ 
-██   ██  ██████  ██   ████  ██████  ██   ██ ██   ██    ██     ██████  
-</pre>
+
+<p><img src="https://cdn.jsdelivr.net/gh/sophiahonopato/sophiahonopato@53bbb475942c715c7999be162e6d3dee92beab96/assets/nome.webp" width="100%" alt="Sophia Honorato"></p>
 
 <p><img src="https://cdn.jsdelivr.net/gh/sophiahonopato/sophiahonopato@eeda246236341be9f67fbb2c8574d1c65aaa25f7/assets/hero.webp" width="100%" alt="Comecei no balcão de uma loja. Hoje tenho a minha empresa. Dev full stack, founder da Made by Louder e maratonista."></p>
 
