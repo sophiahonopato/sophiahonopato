@@ -15,108 +15,44 @@
 ██   ██ ██    ██ ██  ██ ██ ██    ██ ██   ██ ██   ██    ██    ██    ██ 
 ██   ██  ██████  ██   ████  ██████  ██   ██ ██   ██    ██     ██████  
 </pre>
-</div>
 
-<div align="center">
+<p><img src="https://raw.githubusercontent.com/sophiahonopato/sophiahonopato/main/assets/hero.webp" width="100%" alt="Comecei no balcão de uma loja. Hoje tenho a minha empresa. Dev full stack, founder da Made by Louder e maratonista."></p>
 
-### Comecei no balcão de uma loja. Hoje eu tenho a minha empresa.
+<p>
+<a href="https://www.instagram.com/sosohonorato.exe/"><img src="https://raw.githubusercontent.com/sophiahonopato/sophiahonopato/main/assets/b-instagram.png" height="44" alt="Instagram"></a>
+<a href="https://www.tiktok.com/@sosohonorato.exe"><img src="https://raw.githubusercontent.com/sophiahonopato/sophiahonopato/main/assets/b-tiktok.png" height="44" alt="TikTok"></a>
+<a href="https://www.linkedin.com/in/sophiahonorato"><img src="https://raw.githubusercontent.com/sophiahonopato/sophiahonopato/main/assets/b-linkedin.png" height="44" alt="LinkedIn"></a>
+<a href="https://portfoliohonorato.vercel.app"><img src="https://raw.githubusercontent.com/sophiahonopato/sophiahonopato/main/assets/b-portfolio.png" height="44" alt="Portfólio"></a>
+</p>
 
-**Dev full stack &nbsp;✦&nbsp; Founder da Made by Louder &nbsp;✦&nbsp; Maratonista**
+<p><img src="https://raw.githubusercontent.com/sophiahonopato/sophiahonopato/main/assets/sobre.png" width="100%" alt="R$ 0 foi o que gastei pra aprender, tudo 100% gratuito. Cuido das redes da Conecta Devs, do Café Bugado e da WoHackers. Estudo IoT no Senac e quero seguir pra Engenharia de Software. Moro na periferia e falo com quem tá começando sobre tecnologia, IA e carreira."></p>
 
-[**Instagram**](https://www.instagram.com/sosohonorato.exe/) &nbsp;&nbsp;·&nbsp;&nbsp; [**TikTok**](https://www.tiktok.com/@sosohonorato.exe) &nbsp;&nbsp;·&nbsp;&nbsp; [**LinkedIn**](https://www.linkedin.com/in/sophiahonorato) &nbsp;&nbsp;·&nbsp;&nbsp; [**Portfólio**](https://portfoliohonorato.vercel.app)
+<p><img src="https://raw.githubusercontent.com/sophiahonopato/sophiahonopato/main/assets/stack.png" width="100%" alt="O que eu uso: HTML, CSS, JavaScript, TypeScript, React, Node.js, Python, Java, MySQL, Git, Figma e Vercel."></p>
 
-</div>
+<p><a href="https://meteolouco.vercel.app"><img src="https://raw.githubusercontent.com/sophiahonopato/sophiahonopato/main/assets/meteolouco.webp" width="100%" alt="Projeto em destaque, meteolouco.exe: por onde começar na tecnologia sem gastar nada."></a></p>
 
-## ✦ sosohonorato.exe
+<p>
+<a href="https://core-sync-eight.vercel.app"><img src="https://raw.githubusercontent.com/sophiahonopato/sophiahonopato/main/assets/p-core-sync.png" width="49%" alt="Core Sync: interface web pra uma experiência digital empresarial"></a>
+<a href="https://marbrisa.vercel.app"><img src="https://raw.githubusercontent.com/sophiahonopato/sophiahonopato/main/assets/p-mar-brisa.png" width="49%" alt="Mar &amp; Brisa: landing page com foco em design e experiência visual"></a>
+</p>
+<p>
+<a href="https://nutrecare.vercel.app"><img src="https://raw.githubusercontent.com/sophiahonopato/sophiahonopato/main/assets/p-nutrecare.png" width="49%" alt="NutreCare: projeto da minha formação no Espro"></a>
+<a href="https://frr74.vercel.app"><img src="https://raw.githubusercontent.com/sophiahonopato/sophiahonopato/main/assets/p-lavanderia.png" width="49%" alt="Lavanderia: site feito para um cliente"></a>
+</p>
+<p>
+<a href="https://portfoliohonorato.vercel.app"><img src="https://raw.githubusercontent.com/sophiahonopato/sophiahonopato/main/assets/p-portfolio.png" width="49%" alt="Portfólio: cenas 3D feitas em React e Three.js"></a>
+<a href="https://github.com/sophiahonopato/plural"><img src="https://raw.githubusercontent.com/sophiahonopato/sophiahonopato/main/assets/p-plural.png" width="49%" alt="Plural: projeto em grupo no Senac sobre tecnologia e comunidade"></a>
+</p>
+<p>
+<a href="https://github.com/sophiahonopato/DivineGlow"><img src="https://raw.githubusercontent.com/sophiahonopato/sophiahonopato/main/assets/p-divine-glow.png" width="49%" alt="Divine Glow: e-commerce fictício de maquiagem"></a>
+<a href="https://github.com/sophiahonopato/Projeto-Music"><img src="https://raw.githubusercontent.com/sophiahonopato/sophiahonopato/main/assets/p-music.png" width="49%" alt="Projeto Music: experiência web com foco em interface e interação"></a>
+</p>
 
-```ts
-const sophia = {
-  empresa:     "Made by Louder",
-  estudo:      "IoT no Senac",
-  proximo:     "Engenharia de Software",
-  comunidades: ["Conecta Devs", "Café Bugado", "WoHackers"],
-  falo_sobre:  ["tecnologia", "IA", "carreira"],
+<p><sub><b>Código:</b> <a href="https://github.com/sophiahonopato/Core-Sync">Core Sync</a> · <a href="https://github.com/sophiahonopato/Mar-e-Brisa">Mar &amp; Brisa</a> · <a href="https://github.com/sophiahonopato/Nutre-Care">NutreCare</a> · <a href="https://github.com/sophiahonopato/Site-para-lavanderia">Lavanderia</a> · <a href="https://github.com/sophiahonopato/portfolio">Portfólio</a></sub></p>
 
-  front:       ["HTML", "CSS", "JavaScript", "TypeScript", "React"],
-  back:        ["Node.js", "Python", "Java", "MySQL"],
-  ferramentas: ["Git", "Figma", "Vercel"],
+<p><a href="https://www.instagram.com/madebylouder/"><img src="https://raw.githubusercontent.com/sophiahonopato/sophiahonopato/main/assets/louder.webp" width="100%" alt="Made by Louder. Sua marca tá falando alto o suficiente? Sites e sistemas, identidade visual, conteúdo e eventos."></a></p>
 
-  moro_na_periferia: true,
-  gastei_pra_aprender: 0, // tudo o que fiz na área foi 100% gratuito
-};
-
-while (true) {
-  construirEmPublico();
-  errarBarato();
-}
-```
-
-## ✦ Projetos
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3>✦ meteolouco.exe</h3>
-<p>Por onde começar na tecnologia sem gastar nada. Cursos, comunidades, vagas e um plano de 4 semanas.</p>
-<p><code>HTML</code> <code>CSS</code> <code>JavaScript</code></p>
-<p><a href="https://meteolouco.vercel.app"><b>Ver no ar ↗</b></a></p>
-</td>
-<td width="50%" valign="top">
-<h3>✦ Portfólio</h3>
-<p>Meu portfólio com cenas 3D.</p>
-<p><code>React</code> <code>Three.js</code></p>
-<p><a href="https://portfoliohonorato.vercel.app"><b>Ver no ar ↗</b></a> &nbsp;·&nbsp; <a href="https://github.com/sophiahonopato/portfolio">Código</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>✦ Core Sync</h3>
-<p>Interface web para uma experiência digital empresarial.</p>
-<p><a href="https://core-sync-eight.vercel.app"><b>Ver no ar ↗</b></a> &nbsp;·&nbsp; <a href="https://github.com/sophiahonopato/Core-Sync">Código</a></p>
-</td>
-<td width="50%" valign="top">
-<h3>✦ Mar &amp; Brisa</h3>
-<p>Landing page com foco em design e experiência visual.</p>
-<p><a href="https://marbrisa.vercel.app"><b>Ver no ar ↗</b></a> &nbsp;·&nbsp; <a href="https://github.com/sophiahonopato/Mar-e-Brisa">Código</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>✦ NutreCare</h3>
-<p>Projeto da minha formação no Espro.</p>
-<p><a href="https://nutrecare.vercel.app"><b>Ver no ar ↗</b></a> &nbsp;·&nbsp; <a href="https://github.com/sophiahonopato/Nutre-Care">Código</a></p>
-</td>
-<td width="50%" valign="top">
-<h3>✦ Site para lavanderia</h3>
-<p>Site feito para um cliente.</p>
-<p><a href="https://frr74.vercel.app"><b>Ver no ar ↗</b></a> &nbsp;·&nbsp; <a href="https://github.com/sophiahonopato/Site-para-lavanderia">Código</a></p>
-</td>
-</tr>
-</table>
-
-<details>
-<summary><b>Ver mais projetos</b></summary>
-
-<br>
-
-- [**Plural**](https://github.com/sophiahonopato/plural): projeto em grupo no Senac sobre tecnologia e comunidade
-- [**Divine Glow**](https://github.com/sophiahonopato/DivineGlow): e-commerce fictício de maquiagem
-- [**Projeto Music**](https://github.com/sophiahonopato/Projeto-Music): experiência web com foco em interface e interação
-- **Wishes Brand**: e-commerce em React, com catálogo, carrinho e fluxo de compra
-
-</details>
-
-## ✦ Made by Louder
-
-<div align="center">
-
-<h3>Sua marca tá falando alto o suficiente?</h3>
-
-Sites e sistemas &nbsp;✦&nbsp; Identidade visual &nbsp;✦&nbsp; Conteúdo e audiovisual &nbsp;✦&nbsp; Cobertura de eventos
-
-[**Chama na DM: @madebylouder ↗**](https://www.instagram.com/madebylouder/)
-
-<br>
+<p><a href="https://www.instagram.com/madebylouder/"><img src="https://raw.githubusercontent.com/sophiahonopato/sophiahonopato/main/assets/b-dm.png" height="44" alt="Chama na DM"></a></p>
 
 <sub>✦ &nbsp; Feito e no ar vale mais que perfeito na gaveta. &nbsp; ✦</sub>
 
