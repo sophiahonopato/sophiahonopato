@@ -21,27 +21,6 @@ Desde pequena eu tenho curiosidade por tecnologia e por entender como as coisas 
 
 <p><img src="https://cdn.jsdelivr.net/gh/sophiahonopato/sophiahonopato@eeda246236341be9f67fbb2c8574d1c65aaa25f7/assets/sobre.png" width="100%" alt="R$ 0 foi o que gastei pra aprender, tudo 100% gratuito. Cuido das redes da Conecta Devs, do Café Bugado e da WoHackers. Estudo IoT no Senac e quero seguir pra Engenharia de Software. Moro na periferia e falo com quem tá começando sobre tecnologia, IA e carreira."></p>
 
-```ts
-const sophia = {
-  nome:        "Sophia Honorato",
-  local:       "São Paulo, Brasil",
-  empresa:     "Made by Louder",
-  formacao:    { atual: "IoT no Senac", objetivo: "Engenharia de Software" },
-  foco:        ["Front-end", "React", "UI/UX", "Engenharia de Software", "IA"],
-  ferramentas: ["Git", "GitHub", "Figma", "Canva", "VS Code", "Vercel"],
-  comunidades: ["Conecta Devs", "Café Bugado", "WoHackers"],
-  paixoes:     ["tecnologia", "design", "criar projetos", "fitness", "corrida"],
-
-  moro_na_periferia: true,
-  gastei_pra_aprender: 0, // tudo o que fiz na área foi 100% gratuito
-};
-
-while (true) {
-  construirEmPublico();
-  errarBarato();
-}
-```
-
 <p><img src="https://cdn.jsdelivr.net/gh/sophiahonopato/sophiahonopato@eeda246236341be9f67fbb2c8574d1c65aaa25f7/assets/jornada.webp" width="100%" alt="Minha trajetória. Dezembro de 2022: loja de roupa. Novembro de 2024: papelaria. Janeiro de 2026: freelas full stack. Outubro de 2026: fundei a Made by Louder."></p>
 
 <p><img src="https://cdn.jsdelivr.net/gh/sophiahonopato/sophiahonopato@eeda246236341be9f67fbb2c8574d1c65aaa25f7/assets/stack.webp" width="100%" alt="O que eu uso: HTML, CSS, JavaScript, TypeScript, React, Node.js, Python, Java, MySQL, Git, Figma e Vercel."></p>
